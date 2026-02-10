@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SABRINA_B_DAY_2026</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;500;700&display=swap');
+        
+        body {
+            font-family: 'Space Grotesk', sans-serif;
+            background-color: #0a0a0a;
+            color: #fff;
+            overflow-x: hidden;
+        }
+
+        .gradient-text {
+            background: linear-gradient(90deg, #ff7e5f, #feb47b, #86e3ce);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .hidden-section { display: none; }
+    </style>
+</head>
+<body class="flex items-center justify-center min-h-screen">
+
+    <section id="landing1" class="text-center p-6">
+        <div class="mb-6 opacity-50 text-sm tracking-widest uppercase">Madrid // 2026 // Studio Partner</div>
+        <h1 class="text-5xl md:text-7xl font-bold mb-4">SABRINA_ROOT_<span class="gradient-text">ACCESS</span></h1>
+        <p class="text-gray-400 mb-8 max-w-md mx-auto">Se requiere autenticación de amistad de alto nivel para visualizar el contenido de éxito y gratitud.</p>
+        
+        <button onclick="revealLetter()" class="px-8 py-4 border border-white hover:bg-white hover:text-black transition-all duration-500 rounded-full font-bold uppercase tracking-tighter">
+            Desbloquear Destino ✨
+        </button>
+    </section>
+
+    <section id="landing2" class="hidden-section max-w-2xl p-8">
+        <div class="glass-card p-10 rounded-3xl relative overflow-hidden">
+            <div class="absolute top-0 right-0 p-4 text-[10px] opacity-20 rotate-90">SUCCESS_LOG_V2.0</div>
+            
+            <h2 class="text-4xl font-bold mb-6 gradient-text">¡Feliz Cumple, Sabrina! 🎂</h2>
+            
+            <div class="space-y-6 text-lg leading-relaxed text-gray-200">
+                <p>
+                    Desde las bibliotecas de <span class="text-white font-semibold">Madrid</span> hasta los retos del día a día, has sido el 1% de inspiración que hace que todo el código de mi vida funcione.
+                </p>
+                
+                <p>
+                    Gracias por ser mi apoyo incondicional en el estudio y en la realidad. Eres la <span class="italic text-pink-400">partner</span> que todo el mundo desearía tener. 
+                </p>
+
+                <p class="border-l-2 border-pink-500 pl-4 italic">
+                    "Deseo que tu carrera despegue, que tu éxito no tenga bugs y que tu inspiración llegue siempre hasta el cielo."
+                </p>
+
+                <div class="pt-6">
+                    <p class="text-sm text-gray-500">Log_status: Success</p>
+                    <p class="text-sm text-gray-500">Location: Madrid, Spain</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="mt-8 text-center">
+            <a href="#" class="text-xs uppercase tracking-widest opacity-40 hover:opacity-100 transition-opacity">Deployado con amor por tu mejor partner</a>
+        </div>
+    </section>
+
+    <script>
+        function revealLetter() {
+            const l1 = document.getElementById('landing1');
+            const l2 = document.getElementById('landing2');
+            
+            l1.style.opacity = '0';
+            setTimeout(() => {
+                l1.classList.add('hidden-section');
+                l2.classList.remove('hidden-section');
+                l2.style.animation = 'fadeIn 1.5s ease-in forwards';
+            }, 500);
+        }
+    </script>
+
+    <style>
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</body>
+</html>
